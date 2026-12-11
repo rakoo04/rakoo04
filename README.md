@@ -6,7 +6,7 @@ These are the tools that came out of that work, released under open licences.
 
 ## Tools
 
-- **[decision-gate](https://github.com/rakoo04/decision-gate)**: a Claude Code skill that gets a calibrated second opinion before your agent deletes, publishes or spends.
+- **[decision-gate](https://github.com/rakoo04/decision-gate)**: stops your AI coding agent from deleting data, shipping breaking changes or spending money without checking with you first.
 - **[ga4-gsc-clarity-mcp-server](https://github.com/rakoo04/ga4-gsc-clarity-mcp-server)**: gives Claude read access to Google Analytics 4, Search Console and Microsoft Clarity.
 
 ## Writing
